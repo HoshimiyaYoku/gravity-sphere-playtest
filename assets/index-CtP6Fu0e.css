@@ -176,6 +176,8 @@ button, select, input { font: inherit; }
 .feed-settings .select-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 select { min-width: 0; padding: 6px; color: var(--ink); background: #f6f3e8; border: 1px solid #a8ac9c; border-radius: 2px; }
 .feed-controls .button { background: #dae4d8; border-color: #9bab99; }
+#auto-feed { grid-column: 1 / -1; --engraving: url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='currentColor'%20stroke-width='1.5'%20stroke-linecap='round'%20stroke-linejoin='round'%20aria-hidden='true'%20focusable='false'%3e%3cpath%20d='M5%204.5a10%2010%200%200%200%200%2015M7.5%205l12%207-12%207z'/%3e%3cpath%20d='M10.5%209.8v4.4'/%3e%3c/svg%3e"); }
+#auto-feed[aria-pressed="true"] { --engraving: url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='currentColor'%20stroke-width='1.5'%20stroke-linecap='round'%20stroke-linejoin='round'%20aria-hidden='true'%20focusable='false'%3e%3cpath%20d='M4.5%207a9%209%200%200%200%200%2010m15-10a9%209%200%200%201%200%2010M7%205h3v14H7zM14%205h3v14h-3z'/%3e%3c/svg%3e"); background: #31574e; color: #fff0c8; }
 .ball-account { margin-top: 18px; padding: 12px; background: #213a36; color: #e5eade; border-top: 2px solid #bb9b60; }
 .account-heading { flex-wrap: wrap; }
 .account-heading strong { color: #ffe1a4; font-size: 18px; }
