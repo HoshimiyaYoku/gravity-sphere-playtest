@@ -8,8 +8,8 @@
       content="启动遗迹星仪，将探索球推入正面接球槽，点亮炉芯并挑战余烬与星轨 JP。"
     />
     <title>GRAVITY SPHERE · 遗迹星仪</title>
-    <script type="module" crossorigin src="./assets/index-DLV6n4pJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CuumoUUR.css">
+    <script type="module" crossorigin src="./assets/index-VUJixSoC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CAYeTbDN.css">
   </head>
   <body>
     <main id="app">
@@ -73,7 +73,7 @@
         <details class="source-info">
           <summary>源码与许可</summary>
           <p>当前为试玩版，数值、结构与美术仍在调试。</p>
-          <p><a href="https://github.com/HoshimiyaYoku/Gravity-Sphere/tree/4d7164ae0fb08608d6470578af2beb9204aa34e1" target="_blank" rel="noopener noreferrer">免费获取本版完整源码</a></p>
+          <p><a href="https://github.com/HoshimiyaYoku/Gravity-Sphere/tree/80d9e01139d2167d4bb9729e13c925dc05b134ef" target="_blank" rel="noopener noreferrer">免费获取本版完整源码</a></p>
           <p>© 2026 Gravity Sphere 贡献者。程序可按 <a href="./LICENSE.txt" target="_blank" rel="noopener">AGPL-3.0-only</a> 修改和再分发，在适用法律允许的范围内不提供担保。</p>
           <p>原创美术、音乐、音效和剧情采用 <a href="./LICENSES/CC-BY-SA-4.0.txt" target="_blank" rel="noopener">CC BY-SA 4.0</a>。</p>
           <p>第三方许可　<a href="./third-party-licenses/three-MIT.txt" target="_blank" rel="noopener">Three.js</a> · <a href="./third-party-licenses/rapier-Apache-2.0.txt" target="_blank" rel="noopener">Rapier</a> · <a href="./third-party-licenses/vite-MIT.txt" target="_blank" rel="noopener">Vite</a></p>
@@ -165,6 +165,14 @@
 
         <details class="debug-panel">
           <summary>物理调试</summary>
+          <section class="jp-recovery" aria-label="本局大奖回收">
+            <strong>本局大奖回收</strong>
+            <div id="recovery-ember"></div>
+            <div id="recovery-star"></div>
+            <p>回收率按正面球值除以实发球值计算。留台含轨道、整塔和在途球。重置清空统计，测试发奖照常计账。</p>
+          </section>
+          <button id="test-payout" class="button stress-button" type="button">测试余烬 JP · 上轨发 1200 球</button>
+          <button id="tower-star" class="button stress-button" type="button">测试 3000 球星轨高塔</button>
           <label class="tuning-row" for="friction">
             <span>接触摩擦 <output id="friction-value" for="friction"></output></span>
             <input type="range" id="friction" min="0" max="3" step="0.05" />
@@ -195,7 +203,6 @@
           <button id="test-double" class="button stress-button" type="button">试玩星桥 ×2 · 固定翻倍</button>
           <button id="test-ember" class="button stress-button" type="button">试玩余烬三段 JP</button>
           <button id="test-star" class="button stress-button" type="button">试玩星轨叠塔 JP</button>
-          <button id="tower-star" class="button stress-button" type="button">测试 3000 球星轨高塔</button>
           <button id="stress-test" class="button stress-button" type="button">累计投放 1000 压测</button>
           <div class="controls">
             <button id="crowd-600" class="button" type="button">同屏 600 球</button>
