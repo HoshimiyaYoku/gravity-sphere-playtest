@@ -9,8 +9,8 @@
     />
     <title>GRAVITY SPHERE · 遗迹星仪</title>
     <link rel="icon" href="./assets/sphere-D5iYKsLE.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/index-BOLcboCS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DdZ_UOXx.css">
+    <script type="module" crossorigin src="./assets/index-BhQwMo--.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D2Z8WD7V.css">
   </head>
   <body>
     <main id="app">
@@ -21,6 +21,11 @@
           <h1>GRAVITY <span>SPHERE</span></h1>
         </div>
       </header>
+      <div class="jackpots" role="group" aria-label="累积 JP 球数" aria-describedby="jp-guide">
+        <div>余烬 <small>JP</small><strong id="jp-ember">—</strong></div>
+        <div>星轨 <small>起塔</small><strong id="jp-star">—</strong></div>
+        <div>星炉 <small>JP</small><strong id="jp-forge">—</strong></div>
+      </div>
 
       <div class="stage">
         <canvas id="scene" aria-label="遗迹星仪推台、观测屏与实体抽选轮盘"></canvas>
@@ -74,7 +79,7 @@
         <details class="source-info">
           <summary>源码与许可</summary>
           <p>当前为试玩版，数值、结构与美术仍在调试。</p>
-          <p><a href="https://github.com/HoshimiyaYoku/Gravity-Sphere/tree/155c4651dc50a1c201976029fec6e38d50d628fb" target="_blank" rel="noopener noreferrer">免费获取本版完整源码</a></p>
+          <p><a href="https://github.com/HoshimiyaYoku/Gravity-Sphere/tree/dfd4fff40a5d780f1a282043956a16c3afc6f83b" target="_blank" rel="noopener noreferrer">免费获取本版完整源码</a></p>
           <p>© 2026 Gravity Sphere 贡献者。程序可按 <a href="./LICENSE.txt" target="_blank" rel="noopener">AGPL-3.0-only</a> 修改和再分发，在适用法律允许的范围内不提供担保。</p>
           <p>原创美术、音乐、音效和剧情采用 <a href="./LICENSES/CC-BY-SA-4.0.txt" target="_blank" rel="noopener">CC BY-SA 4.0</a>。</p>
           <p>第三方许可　<a href="./third-party-licenses/three-MIT.txt" target="_blank" rel="noopener">Three.js</a> · <a href="./third-party-licenses/rapier-Apache-2.0.txt" target="_blank" rel="noopener">Rapier</a> · <a href="./third-party-licenses/vite-MIT.txt" target="_blank" rel="noopener">Vite</a></p>
@@ -143,6 +148,7 @@
             <div><dt>补球</dt><dd id="account-top-ups">0</dd></div>
             <div><dt>净输赢</dt><dd id="account-net">0</dd></div>
           </dl>
+          <p id="jp-guide" class="debug-note">每实投 1 球，三项 JP 各涨 0.01。开抽锁定整球数，星轨计入起塔值。中奖后保留小数和新投入，未中奖继续累积。独立试玩共用奖池。</p>
           <div class="repair">
             <label for="repair-progress" id="repair-status">古代核心修复</label>
             <progress id="repair-progress"></progress>
@@ -186,7 +192,7 @@
             <div id="recovery-star"></div>
             <p>回收率按正面球值除以实发球值计算。留台含轨道、整塔和在途球。重置清空统计，测试发奖照常计账。</p>
           </section>
-          <button id="test-payout" class="button stress-button" type="button">测试余烬 JP · 上轨发 1200 球</button>
+          <button id="test-payout" class="button stress-button" type="button">回收测试 · 固定发 1200 球</button>
           <button id="tower-star" class="button stress-button" type="button">测试 3000 球星轨高塔</button>
           <label class="tuning-row" for="friction">
             <span>接触摩擦 <output id="friction-value" for="friction"></output></span>
