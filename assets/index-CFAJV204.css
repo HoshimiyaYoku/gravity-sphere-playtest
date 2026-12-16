@@ -124,25 +124,47 @@ h1 span { color: #fff8d5 }
   animation: gleam 1.6s ease-in-out infinite alternate;
 }
 @keyframes gleam { to { background-size: 125px 2px; filter: drop-shadow(0 0 10px var(--light)) brightness(1.6) } }
-#resume, .prize-banner { position: absolute; top: 50%; left: 50%; translate: -50% -50%; color: var(--gold) }
-#resume { padding: 18px 42px; font-size: 20px; box-shadow: 0 0 0 100vmax #020918aa }
+#resume {
+  position: absolute; top: 50%; left: 50%; translate: -50% -50%; color: var(--gold);
+  padding: 18px 42px; font-size: 20px; box-shadow: 0 0 0 100vmax #020918aa;
+}
+.stage { container-type: size }
+#win-scatter { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none }
 .prize-banner {
-  width: min(80%,400px); padding: 12px 0;
-  text-align: center; pointer-events: none; line-height: 1.2;
-  background: radial-gradient(ellipse closest-side,#644327,transparent),linear-gradient(90deg,transparent,#06111ff5 18% 82%,transparent);
-  border-block: 2px solid; border-image: linear-gradient(90deg,transparent,#ffe197,transparent) 1;
-  animation: announce 1.9s ease both;
+  position: absolute; top: 48%; left: 50%; width: min(92%,106cqh,720px); aspect-ratio: 600 / 256;
+  background: url("data:image/svg+xml,%3csvg%20viewBox='0%200%20600%20256'%20xmlns='http://www.w3.org/2000/svg'%3e%3cdefs%3e%3clinearGradient%20id='metal'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23fffbd1'/%3e%3cstop%20offset='.18'%20stop-color='%23ffda88'/%3e%3cstop%20offset='.38'%20stop-color='%23ab5b1e'/%3e%3cstop%20offset='.52'%20stop-color='%23fff3a6'/%3e%3cstop%20offset='.69'%20stop-color='%23d79536'/%3e%3cstop%20offset='.9'%20stop-color='%23ffeda7'/%3e%3cstop%20offset='1'%20stop-color='%23a25117'/%3e%3c/linearGradient%3e%3clinearGradient%20id='sea'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23096187'/%3e%3cstop%20offset='.32'%20stop-color='%23103854'/%3e%3cstop%20offset='.75'%20stop-color='%23041229'/%3e%3cstop%20offset='1'%20stop-color='%23114064'/%3e%3c/linearGradient%3e%3cpath%20id='frame'%20d='M9%20128%2059%2039%20220%2031%20300%205%20380%2031%20541%2039%20591%20128%20541%20217%20380%20225%20300%20251%20220%20225%2059%20217Z'/%3e%3cg%20id='wing'%20fill='url(%23metal)'%3e%3cpath%20d='m69%2099%206%2022%2019%207-19%207-6%2022-6-22-19-7%2019-7zM106%20119l2%206%207%203-7%203-2%206-2-6-7-3%207-3z'/%3e%3cpath%20d='M83%2074h115v2H83zm0%20107h96v2H83zM108%2059h99v1H108zm0%20138h80v1H108z'/%3e%3cpath%20d='M99%2069l4-8m4%208%204-8m4%208%204-8m4%208%204-8m4%208%204-8m4%208%204-8m4%208%204-8'%20fill='none'%20stroke='%23ffe79b'%20stroke-width='2'/%3e%3cpath%20d='M19%20128h17l32-57zM19%20128h17l32%2057z'%20fill='%23e0a149'/%3e%3c/g%3e%3c/defs%3e%3cuse%20href='%23frame'%20fill='url(%23metal)'%20stroke='%23693611'%20stroke-width='3'/%3e%3cuse%20href='%23frame'%20fill='url(%23sea)'%20transform='translate(300%20128)%20scale(.975%20.951)%20translate(-300%20-128)'/%3e%3cuse%20href='%23frame'%20fill='none'%20stroke='%23ffd284'%20stroke-width='2'%20transform='translate(300%20128)%20scale(.943%20.884)%20translate(-300%20-128)'/%3e%3cuse%20href='%23wing'/%3e%3cuse%20href='%23wing'%20transform='translate(600%200)%20scale(-1%201)'/%3e%3cpath%20fill='%239cfff9'%20d='m300%20217%204%208%207%202-7%203-4%208-4-8-7-3%207-2z'/%3e%3c/svg%3e") center / contain no-repeat;
+  text-align: center; pointer-events: none; color: #ffebae; container-type: inline-size;
+  filter: drop-shadow(0 5px 8px #0009) drop-shadow(0 0 14px #ffbf294d);
 }
-@keyframes announce {
-  0% { scale: .77; opacity: 0 }
-  15% { scale: 1.05 }
-  30%, 80% { scale: 1; opacity: 1 }
-  100% { translate: -50% -62%; opacity: 0 }
+.prize-banner:not(.ribbon) > * { position: absolute; left: 50%; translate: -50% -50%; white-space: nowrap }
+.prize-banner:not(.ribbon) img { width: 11%; top: 3%; filter: drop-shadow(0 0 10px #ffa83da8) }
+.prize-banner:not(.ribbon) strong { top: 25%; font: bold 5.1cqw var(--title); letter-spacing: .1em }
+.prize-banner:not(.ribbon) b {
+  top: 50%; font: 12.7cqw var(--figures); color: #ffcf60;
+  background: linear-gradient(#fffcde 14%,#ffeaac 52%,#ffbb3d 56%,#ffde82);
+  background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0.6cqw #884118) drop-shadow(0 0 1.9cqw #ff9f144f);
 }
-.prize-banner img { width: 42px; vertical-align: middle; margin-right: 10px }
-.prize-banner strong { vertical-align: middle; font-size: 22px; letter-spacing: .12em }
-.prize-banner b { display: block; font: min(12vw,8vh,68px)/1.15 var(--figures); color: #fff4bb; text-shadow: 0 3px #ae521c, 0 0 24px #ffaf2d }
-.prize-banner span { letter-spacing: .25em }
+.prize-banner:not(.ribbon) b::before { content:'+' }
+.prize-banner:not(.ribbon) span { top: 76%; color: #adffed; letter-spacing: .08em; font: bold 3.6cqw system-ui }
+.prize-banner.ribbon {
+  container-type: normal; top: 85%; width: max-content; max-width: 95%;
+  aspect-ratio: auto; background: linear-gradient(#143b51f7,#041423f7);
+  border: 1px solid #f8d58e; border-radius: 8px; box-shadow: inset 0 0 0 3px #071926, inset 0 0 0 4px #fff2be66;
+  display: flex; align-items: center; justify-content: center; padding: 7px 15px; gap: .5em;
+  font-size: clamp(13px,min(4.2cqw,3.6cqh),26px);
+}
+.ribbon img { width: 1.65em }
+.ribbon strong { white-space: nowrap; font-family: var(--title) }
+.ribbon b { color: #ffdb80; font-size: 1.08em }
+.ribbon span { display: none }
+.ribbon[data-size=grand][data-icon=starTrack] b::before { content:'塔值 ' }
+.ribbon[data-size=entry] { top: 9%; background: linear-gradient(115deg,#09253ef5,#163952ee); border-color: #fcce73 }
+.ribbon[data-size=entry][data-icon=starTrack] { background: linear-gradient(115deg,#103965f5,#18498cee); border-color: #76cfff }
+.ribbon[data-size=entry][data-icon=ember] { background: linear-gradient(115deg,#662115f5,#461420ee); border-color: #ff9c52 }
+@container (max-width: 430px) {
+  .prize-banner.ribbon { font-size: 13px; padding-inline: 10px }
+}
 .tape {
   grid-area: tape; display: flex; align-items: center; gap: 12px; padding: 0 16px;
   font-size: 13px; background: #081522; color: #bcd0d8; border-block: 1px solid var(--rule);
@@ -289,7 +311,7 @@ dd, .metric strong { color: var(--gold); font-variant-numeric: tabular-nums }
 #drawer .select-row { margin: 12px 0 }
 .loading { position: fixed; inset: 0; display: grid; place-items: center; align-content: center; gap: 20px; background: #081724; color: var(--gold) }
 .loading--hidden { display: none }
-.loading__core { width: 90px; height: 90px; background: url('./observatory-DV3Ass52.svg') center/contain; animation: awaken 5s linear infinite }
+.loading__core { width: 90px; height: 90px; background: url("data:image/svg+xml,%3csvg%20viewBox='0%200%20100%20100'%20xmlns='http://www.w3.org/2000/svg'%3e%3cdefs%3e%3clinearGradient%20id='b'%20x2='.28'%20y2='1'%3e%3cstop%20stop-color='%23ffffdf'/%3e%3cstop%20offset='.4'%20stop-color='%23d69845'/%3e%3cstop%20offset='.64'%20stop-color='%23ffe396'/%3e%3cstop%20offset='1'%20stop-color='%23865630'/%3e%3c/linearGradient%3e%3cradialGradient%20id='s'%20cx='.36'%20cy='.25'%20r='.76'%3e%3cstop%20stop-color='%23fff'/%3e%3cstop%20offset='.36'%20stop-color='%235ff7f7'/%3e%3cstop%20offset='.83'%20stop-color='%23076e92'/%3e%3cstop%20offset='1'%20stop-color='%23052a58'/%3e%3c/radialGradient%3e%3c/defs%3e%3cg%20fill='none'%20stroke='url(%23b)'%3e%3ccircle%20cx='50'%20cy='50'%20r='38'%20fill='%23072337'%20stroke-width='3'/%3e%3ccircle%20cx='50'%20cy='50'%20r='34'%20stroke-width='3'%20stroke-dasharray='1%205.675'/%3e%3cellipse%20cx='50'%20cy='50'%20rx='20'%20ry='40'%20transform='rotate(33%2050%2050)'%20stroke-width='2.5'/%3e%3cellipse%20cx='50'%20cy='50'%20rx='48'%20ry='17'%20transform='rotate(33%2050%2050)'%20stroke-width='2.5'/%3e%3cpath%20fill='url(%23b)'%20d='M50%201l7%2041%2039%208-39%208-7%2041-7-41-39-8%2039-8Z'/%3e%3cpath%20fill='%23fff5c1'%20d='m50%202%200%2048-7-8zm0%2048%207%208-7%2040z'/%3e%3ccircle%20cx='50'%20cy='50'%20r='14'%20fill='url(%23s)'%20stroke-width='3'/%3e%3ccircle%20cx='77'%20cy='23'%20r='4'%20fill='%23ffedb0'/%3e%3ccircle%20cx='21'%20cy='75'%20r='3'%20fill='%23ffedb0'/%3e%3c/g%3e%3c/svg%3e") center/contain; animation: awaken 5s linear infinite }
 @keyframes awaken { to { rotate: 360deg } }
 
 @media (max-height: 789px) {
