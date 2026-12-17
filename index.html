@@ -9,8 +9,8 @@
     />
     <title>GRAVITY SPHERE · 遗迹星仪</title>
     <link rel="icon" href="./assets/observatory-DV3Ass52.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/index-BH3oRayk.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CFAJV204.css">
+    <script type="module" crossorigin src="./assets/index-DTqwn9pG.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BHflYFb0.css">
   </head>
   <body>
     <main id="app">
@@ -46,6 +46,10 @@
           <strong id="prize-name"></strong>
           <b id="prize-value"></b>
           <span id="prize-delivery"></span>
+        </div>
+        <div id="lift-plate" hidden role="status">
+          <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='-3%20-3%2030%2030'%3e%3cdefs%3e%3cradialGradient%20id='gloss'%20cx='.36'%20cy='.2'%20r='.78'%3e%3cstop%20stop-color='%23ffffff'/%3e%3cstop%20offset='.5'%20stop-color='%23ebac25'/%3e%3cstop%20offset='1'%20stop-color='%23173050'/%3e%3c/radialGradient%3e%3c/defs%3e%3ccircle%20cx='12'%20cy='12'%20r='14'%20fill='%2312233a'%20stroke='%2371432a'/%3e%3ccircle%20cx='12'%20cy='12'%20r='12.6'%20fill='url(%23gloss)'%20stroke='%23ffe4a1'/%3e%3cg%20fill='%230e2549'%20fill-opacity='.55'%20stroke='%23fff6ca'%20stroke-width='1.6'%20stroke-linejoin='round'%20stroke-linecap='round'%3e%3cellipse%20cx='12'%20cy='5'%20rx='6'%20ry='2'/%3e%3cpath%20d='M6%205v5c0%202.7%2012%202.7%2012%200V5M6%209.5l-1%201.2v4c0%203%2014%203%2014%200v-4l-1-1.2M5%2014.5l-1%201.2v3.1c0%203.3%2016%203.3%2016%200v-3.1l-1-1.2'/%3e%3c/g%3e%3c/svg%3e" alt="" />
+          <span id="lift-title"></span><strong id="lift-value"></strong><span id="lift-height"></span>
         </div>
         <button type="button" id="resume" hidden>继续游玩</button>
       </div>
@@ -113,7 +117,7 @@
       <dialog id="drawer" aria-labelledby="drawer-title">
         <div class="drawer-header">
           <h2 id="drawer-title">星仪控制室</h2>
-          <a aria-label="免费获取本版完整源码" href="https://github.com/HoshimiyaYoku/Gravity-Sphere/tree/c9cb8481379ac5ad3c56010017e356f466999a7d" target="_blank" rel="noopener noreferrer">本版源码</a>
+          <a aria-label="免费获取本版完整源码" href="https://github.com/HoshimiyaYoku/Gravity-Sphere/tree/cad7e004803583e6b6434542cb07dd2352f474da" target="_blank" rel="noopener noreferrer">本版源码</a>
           <button class="inline" id="close-drawer" type="button" autofocus>返回机台</button>
         </div>
         <div class="drawer-nav">
@@ -137,13 +141,31 @@
               <span id="effective-quality" role="status">当前画质 · 均衡</span>
             </div>
             <button id="cabinet-music" class="button" type="button" aria-label="背景音乐" aria-pressed="true">音乐 开</button>
+            <label class="music-level" for="music-level">音乐音量
+              <input id="music-level" type="range" min="0" max="100" step="1" value="70" />
+              <output id="music-percent" for="music-level">70%</output>
+            </label>
+            <div class="graphics-panel">
+              <label for="music-preview">配乐试听 · 10 秒</label>
+              <select id="music-preview">
+                <option value="">跟随机台</option>
+                <option value="idle">星仪待机</option>
+                <option value="draw">遗迹航向</option>
+                <option value="rim">贴孔回旋</option>
+                <option value="ember">余烬行进曲</option>
+                <option value="star">星轨华尔兹</option>
+                <option value="forge">星炉锻造</option>
+                <option value="lift">黄金塔升起</option>
+                <option value="grand">遗迹凯旋</option>
+              </select>
+            </div>
             <h3>投球</h3>
             <label class="adaptive-feed">
               <input type="checkbox" id="adaptive-feed" checked />
               抽选排队时放慢自动投球
               <span id="auto-interval"></span>
             </label>
-            <p>选择左右轨道和每次投球数。自动投球会启动推块，左右交替投放。手动拖动机台后，从镜头菜单选择「自动运镜」恢复跟随。</p>
+            <p>选择左右轨道和每次投球数。自动投球会启动推块，左右交替投放。特殊球从中央星核舱投下。自动运镜会在升塔时暂停抽选，回到原机位后继续。手动拖动机台后，从镜头菜单选择「自动运镜」恢复跟随。</p>
             <h3>探索指南</h3>
             <p id="navigation-guide"></p>
             <p id="trial-hint">星炉由实体球落槽计奖，中央为 JP，绿色孔追加一球。瀑布收集五颗蓝球，金球定倍率。迷宫进金槽可续轮。奖球从上轨回台，正面落下才入账。独立试玩共用本机账户。</p>

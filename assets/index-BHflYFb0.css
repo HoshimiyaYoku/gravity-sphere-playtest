@@ -311,7 +311,7 @@ dd, .metric strong { color: var(--gold); font-variant-numeric: tabular-nums }
 #drawer .select-row { margin: 12px 0 }
 .loading { position: fixed; inset: 0; display: grid; place-items: center; align-content: center; gap: 20px; background: #081724; color: var(--gold) }
 .loading--hidden { display: none }
-.loading__core { width: 90px; height: 90px; background: url("data:image/svg+xml,%3csvg%20viewBox='0%200%20100%20100'%20xmlns='http://www.w3.org/2000/svg'%3e%3cdefs%3e%3clinearGradient%20id='b'%20x2='.28'%20y2='1'%3e%3cstop%20stop-color='%23ffffdf'/%3e%3cstop%20offset='.4'%20stop-color='%23d69845'/%3e%3cstop%20offset='.64'%20stop-color='%23ffe396'/%3e%3cstop%20offset='1'%20stop-color='%23865630'/%3e%3c/linearGradient%3e%3cradialGradient%20id='s'%20cx='.36'%20cy='.25'%20r='.76'%3e%3cstop%20stop-color='%23fff'/%3e%3cstop%20offset='.36'%20stop-color='%235ff7f7'/%3e%3cstop%20offset='.83'%20stop-color='%23076e92'/%3e%3cstop%20offset='1'%20stop-color='%23052a58'/%3e%3c/radialGradient%3e%3c/defs%3e%3cg%20fill='none'%20stroke='url(%23b)'%3e%3ccircle%20cx='50'%20cy='50'%20r='38'%20fill='%23072337'%20stroke-width='3'/%3e%3ccircle%20cx='50'%20cy='50'%20r='34'%20stroke-width='3'%20stroke-dasharray='1%205.675'/%3e%3cellipse%20cx='50'%20cy='50'%20rx='20'%20ry='40'%20transform='rotate(33%2050%2050)'%20stroke-width='2.5'/%3e%3cellipse%20cx='50'%20cy='50'%20rx='48'%20ry='17'%20transform='rotate(33%2050%2050)'%20stroke-width='2.5'/%3e%3cpath%20fill='url(%23b)'%20d='M50%201l7%2041%2039%208-39%208-7%2041-7-41-39-8%2039-8Z'/%3e%3cpath%20fill='%23fff5c1'%20d='m50%202%200%2048-7-8zm0%2048%207%208-7%2040z'/%3e%3ccircle%20cx='50'%20cy='50'%20r='14'%20fill='url(%23s)'%20stroke-width='3'/%3e%3ccircle%20cx='77'%20cy='23'%20r='4'%20fill='%23ffedb0'/%3e%3ccircle%20cx='21'%20cy='75'%20r='3'%20fill='%23ffedb0'/%3e%3c/g%3e%3c/svg%3e") center/contain; animation: awaken 5s linear infinite }
+.loading__core { width: 90px; height: 90px; background: url('./observatory-DV3Ass52.svg') center/contain; animation: awaken 5s linear infinite }
 @keyframes awaken { to { rotate: 360deg } }
 
 @media (max-height: 789px) {
@@ -462,3 +462,17 @@ dd, .metric strong { color: var(--gold); font-variant-numeric: tabular-nums }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important }
 }
+
+#lift-plate {
+  position:absolute; bottom:5%; left:50%; translate:-50% 0;
+  display:flex; align-items:center; gap:.65em; white-space:nowrap; pointer-events:none;
+  font: bold clamp(13px,min(4cqw,4.4cqh),27px) var(--title); letter-spacing:.04em;
+  border:1px solid #ffda86; background:linear-gradient(135deg,#0e4263f5,#081426fa 50%,#22384cf5);
+  padding:.36em .9em; color:#fff2c4; box-shadow:inset 0 0 0 3px #071723, inset 0 0 0 4px #cfab62, 0 0 16px #ff952654;
+  border-radius:4px 16px;
+}
+#lift-plate img { width:2.4em; filter:drop-shadow(0 0 5px #ffc65e77) }
+#lift-value { color:#ffda79; font-size:1.18em }
+#lift-height { color:#99f7ef }
+.drawer-body .music-level { margin:12px 0; display:grid; grid-template-columns:auto 1fr 4ch; gap:14px; align-items:center; color:var(--gold) }
+.music-level output { font-variant-numeric:tabular-nums; text-align:right }
